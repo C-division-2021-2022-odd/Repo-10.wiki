@@ -8,6 +8,6 @@
 
 1 > kinetic sculptors is to make movement itself an integral part of the design of the sculpture and not merely to impart movement to an already complete static object.
 
-2 > Both apparent and virtual movement are styles of kinetic art
+2 > Both apparent and virtual movement are styles of kinetic art.
 
-3 > kinetic sculpture contains moving parts and/or relies upon motion for its effect. ... 
+3 > kinetic sculpture contains moving parts and/or relies upon motion for its effect. 
