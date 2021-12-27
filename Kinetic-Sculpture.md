@@ -1,6 +1,6 @@
 |Sl.no|	Project|Functions/Working|Components|Mechanism/Principle|Link/Cite|Team member roll num &name|
 |-----|--------|-----------------|----------|--------------------|--------|--------------------------|
-|1.|Kinetic Window|	|Motor-driven part ,Aluminium panels|The movement of work||Anusha Koppad 348|
+|1.|Kinetic Window|	|Motor-driven part ,Aluminium panels|The movement of work |https://youtu.be/ivZk6fOtxZ0|Anusha Koppad 348|
 ||||||https://wonderopolis.org/wonder/have-you-ever-seen-a-kinetic-sculpture#:~:text=Kinetic%20sculptors%20have%20incorporated%20motion,even%20the%20participation%20of%20spectators|
 ||||||https://www.britannica.com/art/kinetic-sculpture#:~:text=kinetic%20sculpture%2C%20sculpture%20in%20which,an%20important%20aspect%20of%20sculpture|
 |2.|Rodchenko Kinetic sculpture|To create movement through space and to enclose space.|Bronze, marble, copper, and brass|It is associated with the rhythm of the path the eye travels|https://www.britannica.com/art/sculpture|
