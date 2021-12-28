@@ -1,11 +1,23 @@
 ### TEAM NUMBER -10
 |SLNO|QUESTIONS |ANSWERS| OBJECTIVE|FUNCTION|CONSTRAINT|
 |-|-|-|-|-|-|
-|1|How should it look?|It should be aesthetically  appealing)|
-|2|What high should the display be?|2 feet(max)|
-|3|Anything that you don't need to be done ?|Nothing specific|
-|4|Where would the display reside?|Indoor/Outdoor|
-|5|What shall be the run time of the sculpture ?|usually the hole day|
-|6|Should it be powered ?|Yes|
-|7|what power source shall be used ? |main power outlet|
-|8|what area should the display occupy? |maximum 2sqfeet|
+|1|What is its purpose ?|To attract people|
+|2|How should it look?|It should be aesthetically  appealing)|
+|3|In what way do you want the sculpture to look appealing ? |something that creates illusion|
+|4|Anything that  needs to be done ?|Nothing specific|
+|5|Where would the display reside?|Indoor/Outdoor|
+|6|What high should the display be?| 1x2 feet(max)|
+|7|what area should the display occupy? |maximum 1x1x1x1sqfeet|
+|8|Do you want the base to fixed |No|
+|9|Should the sculpture be display any specific functions ? |should have motion to it|
+|10|Should it be powered ?|Yes|
+|11|what power source shall it be using ? |main power outlet|
+|12|What shall be the run time of the sculpture?| Not specific|
+|13|
+|14|
+|15|
+|16|
+|17|
+|18|
+|19|
+|20|
