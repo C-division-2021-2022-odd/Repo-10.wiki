@@ -1,7 +1,7 @@
 ### TEAM NUMBER -10
 |SLNO|QUESTIONS |ANSWERS| OBJECTIVE|FUNCTION|CONSTRAINT|
 |-|-|-|-|-|-|
-|1|How should it look?|It should be aesthetically be appealing)|
+|1|How should it look?|It should be aesthetically  appealing)|
 |2|What high should the display be?|2 feet(max)|
 |3|Anything that you don't need to be done ?|Nothing specific|
 |4|Where would the display reside?|Indoor/Outdoor|
