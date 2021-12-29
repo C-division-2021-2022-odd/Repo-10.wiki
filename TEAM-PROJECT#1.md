@@ -13,7 +13,7 @@
 |10|Should it be powered ?|Yes|
 |11|what power source shall it be using ? |main power outlet|
 |12|What shall be the run time of the sculpture?| Not specific|
-|13|
+|13|Any additional features on demand| Yes ( use of lightings)|
 |14|
 |15|
 |16|
