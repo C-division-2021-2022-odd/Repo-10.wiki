@@ -2,8 +2,8 @@
 |SLNO|QUESTIONS |ANSWERS| OBJECTIVE|FUNCTION|CONSTRAINT|
 |-|-|-|-|-|-|
 |1|What is its purpose ?|To attract people |Yes|||
-|2|How should it look?|It should be aesthetically  appealing|
-|3|In what way do you want the sculpture to look appealing ? |something that creates illusion|
+|2|How should it look?|It should be aesthetically  appealing |Yes|||
+|3|In what way do you want the sculpture to look appealing ? |something that creates illusion||Yes||
 |4|Anything that  needs to be done ?|Nothing specific|
 |5|Where would the display reside?|Indoor/Outdoor|
 |6|What high should the display be?| 1x2 feet(max)|
