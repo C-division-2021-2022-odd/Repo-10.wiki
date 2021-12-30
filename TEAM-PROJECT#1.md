@@ -14,10 +14,4 @@
 |11|what power source shall it be using ? | main power outlet | | | Yes |
 |12|What shall be the run time of the sculpture ? | Not specific |yes | | |
 |13|Any additional features on demand | Yes ( use of lightings) | | Yes | |
-|14|
-|15|
-|16|
-|17|
-|18|
-|19|
-|20|What shall be  assigned budget|4000INR|||Yes|
+|14|What shall be  assigned budget|4000INR|||Yes|
