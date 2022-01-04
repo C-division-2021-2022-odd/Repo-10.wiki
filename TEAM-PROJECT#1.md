@@ -15,3 +15,25 @@
 |12|What shall be the run time of the sculpture ? | Not specific |yes | | |
 |13|Any additional features on demand | Yes ( use of lightings) | | Yes | |
 |14|What shall be  assigned budget|4000INR|||Yes|
+
+
+
+| PROBLEM DEFINITION 1.1 |
+|-|
+|[1]>Design a kinetic sculpture that engages people .Which shall possess some motion .|
+
+
+
+
+|PROBLEM DEFINITION 1.2 |
+|-|
+|[2]>The designed sculpture should appeal the people in a way where it creates an geometric
+ illusions when placed indoor\outdoor, which is powered and shall run without no specific time|
+
+
+
+
+
+| PROBLEM STATEMENT 1.3|
+|-|
+|[3]>Design a sculpture that should have height 2ft{max} and should have max area 1 sq ft|
