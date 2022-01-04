@@ -27,8 +27,8 @@
 
 |PROBLEM DEFINITION 1.2 |
 |-|
-|[2]>The designed sculpture should appeal the people in a way where it creates an geometric
- illusions when placed indoor\outdoor, which is powered and shall run without no specific time|
+|[2]>The designed sculpture should appeal the people in a way where it creates a geometric
+ illusions when placed indoor\outdoor, which is powered and shall run with no specific time|
 
 
 
