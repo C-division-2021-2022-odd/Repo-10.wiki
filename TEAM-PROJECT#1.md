@@ -36,4 +36,5 @@
 
 | PROBLEM STATEMENT 1.3|
 |-|
-|[3]>Design a sculpture that should have height 2ft{max} and should have max area 1 sq ft|
+|[3]>Design a sculpture that should have height 2ft{max},should have max area of 1 sq ft and 
+shall only run on main power outlet|
