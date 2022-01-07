@@ -42,15 +42,14 @@
 
 | PROBLEM STATEMENT 1.1 |
 |-|
-|[1]>Design a kinetic sculpture that engages people .Which shall possess some motion. |
+|[1]>|
 
 
 
 
-|PROBLEM DEFINITION 1.2 |
+|PROBLEM STATEMENT 1.2 |
 |-|
-|[2]>The designed sculpture should appeal the people in a way where it creates a geometric
- illusions when placed indoor\outdoor, which is powered and shall run with no specific time|
+|[2]>|
 
 
 
@@ -58,4 +57,4 @@
 
 | PROBLEM STATEMENT 1.3|
 |-|
-|[3]
+|[3]>|
