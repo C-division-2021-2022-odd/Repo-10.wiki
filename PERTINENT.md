@@ -1,4 +1,24 @@
 ### TEAM NUMBER -10
+
+|Need statement|
+|-|
+|Artifact collector conductor conducting an exhibition of different of art formations and needs a mechanized kinetic art|
+
+
+
+
+
+|Problem definition|
+|-|
+|Design a kinetic sculpture that engages people .Which shall possess some motion. The designed sculpture should appeal the people in a way where it creates a geometric illusions when placed indoor\outdoor, which is powered and shall run with no specific time .The designed  sculpture  shall only run on main power outlet.|
+
+
+|Question and Answer Table|
+|--|
+
+
+
+
 |SLNO|QUESTIONS |ANSWERS| OBJECTIVE|FUNCTION|CONSTRAINT|
 |-|-|-|-|-|-|
 |1|What is its purpose ?|To attract people |Yes|||
@@ -15,12 +35,14 @@
 |12|What shall be the run time of the sculpture ? | Not specific |yes | | |
 |13|Any additional features on demand | Yes ( use of lightings) | | Yes | |
 |14|What shall be  assigned budget|4000INR|||Yes|
+|15|How shall it possess the motion?|through geometric shape shifting||Yes||
 
 
 
-| PROBLEM DEFINITION 1.1 |
+
+| PROBLEM STATEMENT 1.1 |
 |-|
-|[1]>Design a kinetic sculpture that engages people .Which shall possess some motion .|
+|[1]>Design a kinetic sculpture that engages people .Which shall possess some motion. |
 
 
 
@@ -36,5 +58,4 @@
 
 | PROBLEM STATEMENT 1.3|
 |-|
-|[3]>Design a sculpture that should have height 2ft{max},should have max area of 1 sq ft and 
-shall only run on main power outlet|
+|[3]
