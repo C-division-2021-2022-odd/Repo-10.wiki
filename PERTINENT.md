@@ -42,7 +42,7 @@
 
 | PROBLEM STATEMENT 1.1 |
 |-|
-|>Design a model that serves as showpiece which should be automatic ,can luminous which should   |
+|>Design a model that serves as showpiece and would attract people. It should be automatic ,can be luminous, which should be portable and it should be user-friendly with less maintenance.|
 
 
 
