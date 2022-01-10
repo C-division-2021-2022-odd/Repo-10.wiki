@@ -58,3 +58,19 @@
 | PROBLEM STATEMENT 1.3|
 |-|
 |[3]>|
+
+
+
+
+
+
+|Sl/no| OBJECTIVE  LIST|
+|-|-|
+|1.|The Model should be portable
+|2.|Il shall serve as a showpiece
+|3.|The Model should be Automatic
+|4.|The Model can be shiny/luminous
+|5.|The Model should be user-friendly      
+
+
+
