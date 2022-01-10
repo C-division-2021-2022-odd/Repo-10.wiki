@@ -2,7 +2,7 @@
 
 |Need statement|
 |-|
-|Artifact collector conductor conducting an exhibition of different of art formations and needs a mechanized kinetic art|
+|Artifact collector conducting an exhibition of different of art formations and needs a mechanized kinetic art|
 
 
 
