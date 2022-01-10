@@ -66,7 +66,7 @@
    
 |PROBLEM STATEMENT 1.2 |
 |-|
-|>|
+|>Design a model that serves as showpiece and would attract people. It should be automatic ,can be luminous, which should be portable and it should be user-friendly with less maintenance .The volume of the project/structure should be within 2 cubic feet ,weight should be upto 5kg to 6kg .Model should be completed within the time limit of 50 to 60 days and in less than the budget of Rupees 4000.|
 
 
 
