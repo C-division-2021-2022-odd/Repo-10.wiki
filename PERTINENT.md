@@ -42,22 +42,9 @@
 
 | PROBLEM STATEMENT 1.1 |
 |-|
-|[1]>|
+|>|
 
 
-
-
-|PROBLEM STATEMENT 1.2 |
-|-|
-|[2]>|
-
-
-
-
-
-| PROBLEM STATEMENT 1.3|
-|-|
-|[3]>|
 
 
 
@@ -71,6 +58,30 @@
 |3.|The Model should be Automatic
 |4.|The Model can be shiny/luminous
 |5.|The Model should be user-friendly      
+
+
+
+
+
+|Sl/no |FUNCTION|
+|1|       |     
+
+
+
+|PROBLEM STATEMENT 1.2 |
+|-|
+|>|
+
+
+
+
+|Sl/no| CONSTRAINTS|
+|1|
+
+
+| PROBLEM STATEMENT 1.3|
+|-|
+|> |
 
 
 
