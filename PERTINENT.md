@@ -63,11 +63,7 @@
 
 
 
-|Sl/no |FUNCTION|
-|1|       |     
-
-
-
+   
 |PROBLEM STATEMENT 1.2 |
 |-|
 |>|
@@ -75,8 +71,14 @@
 
 
 
-|Sl/no| CONSTRAINTS|
-|1|
+
+
+
+|Sl/no|FUNCTION|
+|-|-|
+|1|       |  
+
+
 
 
 | PROBLEM STATEMENT 1.3|
@@ -85,3 +87,11 @@
 
 
 
+
+
+
+
+
+|Sl/no| CONSTRAINTS|
+|-|-|
+|1|                 |
