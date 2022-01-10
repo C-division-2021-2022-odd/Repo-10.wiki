@@ -42,7 +42,7 @@
 
 | PROBLEM STATEMENT 1.1 |
 |-|
-|>|
+|>Design a model that serves as showpiece which should be automatic ,can luminous which should   |
 
 
 
