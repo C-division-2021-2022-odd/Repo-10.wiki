@@ -83,7 +83,7 @@
 
 | PROBLEM STATEMENT 1.3|
 |-|
-|> |
+|>Design a model having the features such as which accepts User input and allows selection of patterns from list. This allows to select the direction and speed ,display different patterns ,the selected pattern is displayed with its speed and direction|
 
 
 
