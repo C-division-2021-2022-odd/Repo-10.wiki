@@ -2,7 +2,7 @@
 
 |Need statement|
 |-|
-|Artifact collector conducting an exhibition of different of art formations and needs a mechanized kinetic art|
+|An Artifact collector conducting an exhibition for different forms of art formations and needs a mechanized art sculpture|
 
 
 
