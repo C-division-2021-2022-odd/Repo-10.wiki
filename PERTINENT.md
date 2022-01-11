@@ -76,14 +76,17 @@
 
 |Sl/no|FUNCTION|
 |-|-|
-|1|       |  
+| 1.|	Accept User Input|
+|2.|	Pattern Selection|
+|3.|	Direction & Speed Selection|
+|4.|	Display the Selected pattern with its speed and direction      |  
 
 
 
 
 | PROBLEM STATEMENT 1.3|
 |-|
-|>Design a model having the features such as which accepts User input and allows selection of patterns from list. This allows to select the direction and speed ,display different patterns ,the selected pattern is displayed with its speed and direction|
+|>Design a model that serves as showpiece and would attract people. It should be automatic ,can be luminous, which should be portable and it should be user-friendly with less maintenance .The volume of the project/structure should be within 2 cubic feet ,weight should be upto 5kg to 6kg .Model should be completed within the time limit of 50 to 60 days and in less than the budget of Rupees 4000 and the  model having the features such as which accepts User input and allows selection of patterns from list. This allows to select the direction and speed ,display different patterns ,the selected pattern is displayed with its speed and direction|
 
 
 
@@ -94,4 +97,15 @@
 
 |Sl/no| CONSTRAINTS|
 |-|-|
-|1|                 |
+|1.|	The volume of the model should be 2 cubic feet|
+|2.|	The weight of the model should be 0.5-1 kilograms|
+|3.|	The model should be completed within 50/60 days|
+|4.|	The budget of the model should be within Rs.4000 |
+
+
+
+
+
+
+
+
