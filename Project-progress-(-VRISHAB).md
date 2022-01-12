@@ -10,3 +10,17 @@
 |1 > kinetic sculptors is to make movement itself an integral part of the design of the sculpture and not merely to impart movement to an already complete static object.https://www.britannica.com/art/kinetic-sculpture|
 |2 > Both apparent and virtual movement are styles of kinetic art.<> https://en.wikipedia.org|
 |3 > kinetic sculpture contains moving parts and/or relies upon motion for its effect. https://youtu.be/KbQ5XMsKplI |
+
+
+
+
+
+
+
+
+
+ Project Kinetic sculpture
+|Si.no.|Project|Function|components|principle/mechanism|link/site|Team no., roll no., Name|
+|------|-------|--------|----------|------------------|---------|------------------------|
+|1|Balancing man|continuous in motion|stell rod ,wire cutter,etc.|physical dynamic motion|https://youtu.be/kLdEeU3cuqA|(10),[322], jagadish krishnaraddi T|
+|2|Balancing Bird|Balancing with beak||center of gravity|https://youtu.be/358scabHBE0|(10),[322], jagadish krishnaraddi T|
