@@ -1,4 +1,15 @@
-  |Sl.no| Sub-functions| Mean 1|Mean 2|Mean 3|Mean 4|
+  ![Screenshot (5)](https://user-images.githubusercontent.com/96572498/148813982-ea84bda7-9add-436c-80da-3c031b743200.png)
+
+
+
+
+
+
+
+
+
+
+|Sl.no| Sub-functions| Mean 1|Mean 2|Mean 3|Mean 4|
   |-----|--------------|-|-|-|-|
   |1.|Illustrate the geometric motion |![084921f8-93e8-4bcf-8fdf-57c955aeed2b](https://user-images.githubusercontent.com/96572498/148880325-fff0e730-84ae-47fe-b1cc-6f72e8dcc2de.jpg)|![98f1c87e-4c64-45a4-a2d6-fc757d44a941](https://user-images.githubusercontent.com/96572498/148880335-82fa8ee2-1409-417b-b3c1-5c7399d02aa5.jpg)|![b7279b79-57f1-49dd-9def-622d4c3faeb4](https://user-images.githubusercontent.com/96572498/148880361-4863638b-0441-4923-a68a-3a8cbc7df937.jpg)|![image](https://user-images.githubusercontent.com/96572498/148881354-1a64f1dc-6149-4bc0-9fb7-414b535fe55c.png)|
   |2|Segregation of parts and their movements|![a10d4753-d80f-4be0-8a39-2afec9c6b3cd](https://user-images.githubusercontent.com/96572498/148880804-531542ca-b0a4-45cf-b231-f71c8c6cb2bc.jpg)|![image](https://user-images.githubusercontent.com/96572498/148881930-1854076d-28f1-4a99-ae0f-85a6c70f9682.png)|||
